@@ -2,8 +2,8 @@ name: Update EOD prices
 
 on:
   schedule:
-    - cron: "30 13 * * 1-5"  # 19:00 IST, after Bhavcopy is published
-    - cron: "30 16 * * 1-5"  # 22:00 IST, retry in case the exchange was late
+    - cron: "37 13 * * 1-5"  # 19:07 IST, after Bhavcopy is published
+    - cron: "37 16 * * 1-5"  # 22:07 IST, retry in case the exchange was late
   workflow_dispatch:
 
 permissions:
@@ -17,7 +17,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Fetch Bhavcopy and build prices.json
         run: python3 fetch_prices.py

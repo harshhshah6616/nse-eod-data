@@ -46,7 +46,7 @@ NSE's symbol-change list. If NSE's lists can't be fetched, the previous day's na
 ## How it updates
 
 [.github/workflows/update-prices.yml](.github/workflows/update-prices.yml) runs on weekdays at
-19:00 IST, with a retry at 22:00 IST. It runs [fetch_prices.py](fetch_prices.py), which uses only the
+19:07 IST, with a retry at 22:07 IST. It runs [fetch_prices.py](fetch_prices.py), which uses only the
 Python standard library, and commits `prices.json` only when a newer trading day is available.
 To run it on demand, go to **Actions → Update EOD prices → Run workflow**.
 
