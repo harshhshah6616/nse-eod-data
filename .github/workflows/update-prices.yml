@@ -5,6 +5,11 @@ on:
     - cron: "37 13 * * 1-5"  # 19:07 IST, after Bhavcopy is published
     - cron: "37 16 * * 1-5"  # 22:07 IST, retry in case the exchange was late
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - fetch_prices.py
+      - .github/workflows/update-prices.yml
 
 permissions:
   contents: write
